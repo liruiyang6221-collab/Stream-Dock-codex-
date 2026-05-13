@@ -1,0 +1,43 @@
+{
+  "Author": "Local",
+  "Name": "Codex Usage Monitor",
+  "Description": "Monitor local Codex usage on StreamDock.",
+  "Version": "1.0.0",
+  "Icon": "assets/plugin-icon.png",
+  "URL": "https://github.com/MiraboxSpace/StreamDock-Plugin-SDK",
+  "CodePath": "plugin/app.js",
+  "CodePathWin": "plugin/app.js",
+  "CodePathMac": "plugin/app.js",
+  "SDKVersion": 2,
+  "Nodejs": {
+    "Version": "20"
+  },
+  "Software": {
+    "MinimumVersion": "3.10.188.226"
+  },
+  "OS": [
+    {
+      "Platform": "windows",
+      "MinimumVersion": "10"
+    }
+  ],
+  "Actions": [
+    {
+      "Icon": "assets/action-icon.png",
+      "Name": "Codex Usage",
+      "DisableAutomaticStates": true,
+      "Settings": {},
+      "States": [
+        {
+          "Image": "assets/action-icon.png",
+          "Title": "Codex",
+          "TitleAlignment": "center"
+        }
+      ],
+      "SupportedInMultiActions": false,
+      "Tooltip": "Monitor local Codex usage",
+      "UUID": "com.local.codex.usage.monitor",
+      "PropertyInspectorPath": "propertyInspector/index.html"
+    }
+  ]
+}

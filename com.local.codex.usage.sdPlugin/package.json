@@ -1,0 +1,14 @@
+{
+  "name": "com.local.codex.usage",
+  "version": "1.0.0",
+  "description": "StreamDock plugin that monitors local Codex usage.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "package": "node scripts/package.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

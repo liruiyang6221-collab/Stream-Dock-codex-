@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Codex Usage Monitor</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <label>
+        <span>Codex 记录位置</span>
+        <input id="codexPath" type="text" autocomplete="off">
+      </label>
+
+      <div class="row">
+        <label>
+          <span>刷新间隔（秒）</span>
+          <input id="refreshSeconds" type="number" min="10" max="3600" step="5">
+        </label>
+      </div>
+
+      <div class="row two">
+        <label>
+          <span>注意阈值（%）</span>
+          <input id="warnThreshold" type="number" min="0" max="99" step="1">
+        </label>
+        <label>
+          <span>危险阈值（%）</span>
+          <input id="dangerThreshold" type="number" min="1" max="100" step="1">
+        </label>
+      </div>
+
+      <label class="check">
+        <input id="showResetTime" type="checkbox">
+        <span>按钮显示重置日期</span>
+      </label>
+
+      <button id="refresh" type="button">立即刷新</button>
+      <p id="status">等待 StreamDock 连接...</p>
+    </main>
+    <script src="inspector.js"></script>
+  </body>
+</html>
